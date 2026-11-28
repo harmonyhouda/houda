@@ -1,4 +1,3 @@
-import React from 'react';
 import Hero from '../sections/home/Hero';
 import TrustBar from '../sections/home/TrustBar';
 import NextProgram from '../sections/home/NextProgram';

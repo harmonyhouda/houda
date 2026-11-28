@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { useParams } from 'react-router-dom';
 import ProgramHero from '../sections/program-details/ProgramHero';
 import ProgramCurriculum from '../sections/program-details/ProgramCurriculum';

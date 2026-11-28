@@ -1,4 +1,4 @@
-import React, { useMemo, useRef, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { motion, useInView, useReducedMotion } from 'framer-motion';
 import testimonialsData from '../../data/testimonials.json';
 import { assignMarkersToStories, TREE_ARTWORK } from './treeLayout';

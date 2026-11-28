@@ -1,4 +1,3 @@
-import React from 'react';
 import BookletHero from '../sections/free-booklet/BookletHero';
 import BookletFeatures from '../sections/free-booklet/BookletFeatures';
 import '../celestial.css';

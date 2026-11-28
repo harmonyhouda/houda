@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import '../celestial.css';
 import AboutHero from '../sections/about/AboutHero';

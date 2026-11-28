@@ -1,5 +1,3 @@
-import React from 'react';
-import { motion } from 'framer-motion';
 
 const ProgramCurriculum = ({ data }) => {
     if (!data || !data.items || data.items.length === 0) return null;

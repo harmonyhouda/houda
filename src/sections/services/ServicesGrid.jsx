@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { Tag, MapPin, ArrowLeft, LayoutGrid, List } from 'lucide-react';
+import { useState } from 'react';
+import { motion } from 'framer-motion';
+import { ArrowLeft } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 import programsData from '../../data/programs.json';

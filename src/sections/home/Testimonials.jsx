@@ -1,4 +1,4 @@
-import React, { useRef, useEffect, useState } from 'react';
+import { useRef, useEffect, useState } from 'react';
 import { motion, useAnimationFrame, useMotionValue } from 'framer-motion';
 import ImpactTree from '../../components/ImpactTree/ImpactTree';
 
@@ -26,7 +26,6 @@ const Testimonials = ({ isCompact = false }) => {
 };
 
 const CompactTestimonialsTicker = () => {
-  const isCompact = true;
   const x = useMotionValue(0);
   const [trackWidth, setTrackWidth] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
@@ -63,29 +62,10 @@ const CompactTestimonialsTicker = () => {
   });
 
   return (
-    <section id="testimonials" className={`testimonials-ticker-section celestial-theme ${isCompact ? 'compact-mode' : ''}`}>
-      {/* CELESTIAL BACKGROUND ELEMENTS */}
-      {!isCompact && (
-        <div className="celestial-bg-elements">
-          <div className="star-field-local"></div>
-          <div className="nebula-glow-local"></div>
-          <div className="ambient-orb-local orb-gold-local"></div>
-          <div className="ambient-orb-local orb-purple-local"></div>
-        </div>
-      )}
-
-      {!isCompact && (
-        <div className="ticker-title-wrapper" style={{ position: 'relative', zIndex: 10 }}>
-          <span className="ticker-mini-title">صدى التأثير</span>
-          <h2 className="ticker-main-title">مشاعر حقيقية.. وقصص تحول</h2>
-        </div>
-      )}
-
-      {isCompact && (
-        <div className="ticker-title-wrapper compact" style={{ marginBottom: '30px', position: 'relative', zIndex: 10 }}>
-          <span className="ticker-mini-title" style={{ fontSize: '0.65rem' }}>تجارب المشتركين</span>
-        </div>
-      )}
+    <section id="testimonials" className="testimonials-ticker-section celestial-theme compact-mode">
+      <div className="ticker-title-wrapper compact" style={{ marginBottom: '30px', position: 'relative', zIndex: 10 }}>
+        <span className="ticker-mini-title" style={{ fontSize: '0.65rem' }}>تجارب المشتركين</span>
+      </div>
 
       <div
         className="testimonials-ticker-container"
@@ -111,7 +91,7 @@ const CompactTestimonialsTicker = () => {
               <img
                 src={item.image}
                 alt="Review"
-                className={`ticker-img-pure ${isCompact ? 'small-img' : ''}`}
+                className="ticker-img-pure small-img"
                 draggable="false"
                 onLoad={updateWidth}
               />

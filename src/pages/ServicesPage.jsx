@@ -1,4 +1,3 @@
-import React from 'react';
 import ServicesGrid from '../sections/services/ServicesGrid';
 
 const ServicesPage = () => {

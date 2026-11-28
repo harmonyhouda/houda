@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { X, Mail, Download, AlertCircle, CheckCircle } from 'lucide-react';
 import './EmailCaptureModal.css';
 

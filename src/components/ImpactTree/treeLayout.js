@@ -20,7 +20,7 @@ export const TREE_ARTWORK = {
  * Deterministic pool of luminous orb positions calibrated to `harmony-tree.jpg`.
  * `variant`: 'gold' | 'plum' — alternates warm golden light orbs and royal amethyst orbs.
  */
-export const MARKER_SLOTS = [
+const MARKER_SLOTS = [
   { id: 'slot-01', x: 50.0, y: 15.0, variant: 'gold', size: 'lg', delay: 0.0 },
   { id: 'slot-02', x: 34.5, y: 20.5, variant: 'plum', size: 'md', delay: 0.08 },
   { id: 'slot-03', x: 64.5, y: 20.5, variant: 'gold', size: 'md', delay: 0.14 },

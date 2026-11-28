@@ -1,4 +1,3 @@
-import React from 'react';
 import StoryMarker from './StoryMarker';
 
 const TreeOverlay = ({

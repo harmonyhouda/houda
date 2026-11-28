@@ -1,7 +1,7 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Download, Sparkles, ShieldCheck, ArrowLeft } from 'lucide-react';
+import { Download, ShieldCheck, ArrowLeft } from 'lucide-react';
 import EmailCaptureModal from '../../components/EmailCaptureModal';
 
 const BookletHero = () => {

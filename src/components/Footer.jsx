@@ -1,4 +1,3 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
 import { Instagram, Youtube, Phone, Send } from 'lucide-react';
 

@@ -1,4 +1,3 @@
-import React from 'react';
 
 const TrustBar = () => {
     const brands = [
