@@ -253,7 +253,7 @@ const PaymentMethods = () => {
                         <div className="payment-info-list">
                             <div className="info-item">
                                 <span className="info-label">الوكالات المدعومة</span>
-                                <span className="info-value">Western Union / Ria / WafaCash / Cash Plus / Chaabi Cash / Damane Cash</span>
+                                <span className="info-value">Taptap send / Ria / WafaCash / Cash Plus / Chaabi Cash / Damane Cash</span>
                             </div>
                             <div className="info-item">
                                 <span className="info-label">الاسم الكامل</span>
