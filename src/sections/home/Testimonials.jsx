@@ -1,5 +1,6 @@
 import React, { useRef, useEffect, useState } from 'react';
 import { motion, useAnimationFrame, useMotionValue } from 'framer-motion';
+import ImpactTree from '../../components/ImpactTree/ImpactTree';
 
 const testimonials = [
   { id: 1, image: '/t1.jpeg' },
@@ -17,6 +18,15 @@ const testimonials = [
 ];
 
 const Testimonials = ({ isCompact = false }) => {
+  if (!isCompact) {
+    return <ImpactTree />;
+  }
+
+  return <CompactTestimonialsTicker />;
+};
+
+const CompactTestimonialsTicker = () => {
+  const isCompact = true;
   const x = useMotionValue(0);
   const [trackWidth, setTrackWidth] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
