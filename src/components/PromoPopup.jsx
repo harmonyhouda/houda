@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 import { X, Sparkles, ArrowLeft } from 'lucide-react';
 
 const PromoPopup = () => {
@@ -21,8 +21,8 @@ const PromoPopup = () => {
         badge: '✨ برنامج متكامل • 4 أشهر بمتابعة قريبة',
         title: 'جاهزة تـخـرجـي مـن نـفـس السيناريو… وتـخـلـقـي واقعًا يـشـبـهـك؟',
         desc: '4 أشهر من الوعي والتحرر والاستحقاق والظهور والمال… وصولًا لهوية جديدة وواقع تختارينه بوعي داخل مجموعة خاصة ومحدودة.',
-        link: '/program-details/رحلة-وعي-وخلق-الواقع',
-        btnText: 'اكتشفي تفاصيل البرنامج'
+        link: 'https://wa.me/212643354739?text=' + encodeURIComponent('مرحباً، أريد الاستفسار عن برنامج رحلة وعي وخلق الواقع 🌸'),
+        btnText: 'أريد معرفة تفاصيل البرنامج'
     };
 
     useEffect(() => {
@@ -79,14 +79,16 @@ const PromoPopup = () => {
                                     <button className="promo-secondary-btn" onClick={handleClose}>
                                         تصفح الموقع أولاً
                                     </button>
-                                    <Link 
-                                        to={program.link} 
+                                    <a 
+                                        href={program.link} 
+                                        target="_blank"
+                                        rel="noopener noreferrer"
                                         className="promo-cta-btn"
                                         onClick={handleClose}
                                     >
                                         <span>{program.btnText}</span>
                                         <ArrowLeft size={18} />
-                                    </Link>
+                                    </a>
                                 </div>
                             </div>
                         </div>
