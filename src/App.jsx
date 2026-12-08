@@ -6,6 +6,7 @@ import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
 import PromoPopup from './components/PromoPopup';
 import WhatsAppWidget from './components/WhatsAppWidget';
+import MobileBottomNav from './components/MobileBottomNav';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 
@@ -53,6 +54,7 @@ function App() {
             </Routes>
           </Suspense>
           <Footer />
+          <MobileBottomNav />
         </div>
         <Analytics />
         <SpeedInsights />

@@ -307,12 +307,6 @@
         z-index: 30;
     }
 
-    .promo-floating-badge {
-        bottom: 16px;
-        left: 16px;
-        padding: 10px 16px;
-        font-size: 13px;
-    }
 }
 
 /* Animations */
@@ -422,4 +416,20 @@
 
 .promo-dismiss-btn:active {
     transform: translateY(0);
+}
+
+@media (max-width: 950px) {
+    .promo-floating-badge {
+        bottom: 80px;
+        left: 16px;
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .promo-floating-badge {
+        bottom: 78px;
+        left: 16px;
+    }
 }

@@ -386,16 +386,28 @@
 }
 
 /* Responsive adjustments */
+@media (max-width: 950px) {
+    .whatsapp-widget-container {
+        bottom: 80px;
+        right: 20px;
+    }
+
+    .whatsapp-chat-box,
+    .whatsapp-greeting-bubble {
+        bottom: 70px;
+    }
+}
+
 @media (max-width: 480px) {
     .whatsapp-widget-container {
-        bottom: 20px;
-        right: 20px;
+        bottom: 78px;
+        right: 16px;
     }
     
     .whatsapp-chat-box {
         bottom: 70px;
         width: 320px;
-        max-width: calc(100vw - 40px);
+        max-width: calc(100vw - 32px);
     }
     
     .whatsapp-greeting-bubble {
