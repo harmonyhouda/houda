@@ -10,7 +10,7 @@ const FreeCourseHero = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.1, duration: 0.6 }}
             >
-                <span>كورس مجاني</span>
+                <span>ورشة مجانية</span>
             </motion.div>
 
             <motion.h1
@@ -19,9 +19,9 @@ const FreeCourseHero = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.2, duration: 0.7 }}
             >
-                التحرر من المشاعر السلبية
+                حرر طفلك
                 <br />
-                <span className="fcp-hero-title-serif">وشفاء الطفل الداخلي</span>
+                <span className="fcp-hero-title-serif">الداخلي</span>
             </motion.h1>
 
             <motion.p

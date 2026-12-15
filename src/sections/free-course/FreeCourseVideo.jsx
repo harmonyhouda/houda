@@ -1,8 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 
-// ✅ رابط Bunny بنفس إعدادات دورة تذكر
-const BUNNY_IFRAME_SRC = "https://player.mediadelivery.net/embed/707960/1ed39500-2278-4e11-843f-c77bdca357a2?autoplay=false&loop=false&muted=false&preload=true&responsive=true";
+// ✅ رابط Bunny بنفس إعدادات الموقع
+const BUNNY_IFRAME_SRC = "https://player.mediadelivery.net/embed/707960/585a4b3d-5d28-4bb3-bd89-e623dce1d145?autoplay=false&loop=false&muted=false&preload=true&responsive=true";
 
 const FreeCourseVideo = () => {
     return (
@@ -16,10 +16,10 @@ const FreeCourseVideo = () => {
                 <div className="fcp-iframe-container">
                     <iframe
                         src={BUNNY_IFRAME_SRC}
-                        title="كورس التحرر من المشاعر السلبية وشفاء الطفل الداخلي"
+                        title="ورشة مجانية - حرر طفلك الداخلي"
                         className="fcp-video-iframe"
                         loading="lazy"
-                        allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
+                        allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture; fullscreen;"
                         allowFullScreen={true}
                     ></iframe>
                 </div>

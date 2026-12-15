@@ -22,7 +22,7 @@ const FreeCourseBenefits = () => {
             <div className="fcp-hero-tag">
                 <span>ماذا ستكتسبين</span>
             </div>
-            <h2 className="fcp-section-title">ماذا ستعيشين في هذا الكورس؟</h2>
+            <h2 className="fcp-section-title">ماذا ستعيشين في هذه الورشة؟</h2>
 
             <div className="fcp-benefits-grid">
                 {benefits.map((benefit, i) => (
