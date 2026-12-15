@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 // ✅ رابط Bunny بنفس إعدادات الموقع
-const BUNNY_IFRAME_SRC = "https://player.mediadelivery.net/embed/707960/585a4b3d-5d28-4bb3-bd89-e623dce1d145?autoplay=false&loop=false&muted=false&preload=true&responsive=true";
+const BUNNY_IFRAME_SRC = "https://player.mediadelivery.net/embed/707960/dfbd80e0-7c1c-4187-9c88-09fe5dbd3429?autoplay=false&loop=false&muted=false&preload=true&responsive=true";
 
 const FreeCourseVideo = () => {
     return (
