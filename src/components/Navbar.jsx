@@ -130,6 +130,7 @@ const Navbar = () => {
                             كتيب مجاني
                         </Link>
                     </li>
+                    {/* تم إخفاء رابط الورشة المجانية مؤقتاً
                     <li>
                         <Link
                             to="/free-course"
@@ -138,6 +139,7 @@ const Navbar = () => {
                             ورشة مجانية
                         </Link>
                     </li>
+                    */}
                     <li>
                         {isHome ? (
                             <a
@@ -193,7 +195,7 @@ const Navbar = () => {
                         <li><Link to="/services" onClick={() => setIsMobileMenuOpen(false)}>الخدمات</Link></li>
                         <li><Link to="/meditations" onClick={() => setIsMobileMenuOpen(false)}>تأملات</Link></li>
                         <li><Link to="/free-guide" onClick={() => setIsMobileMenuOpen(false)}>كتيب مجاني</Link></li>
-                        <li><Link to="/free-course" onClick={() => setIsMobileMenuOpen(false)}>ورشة مجانية</Link></li>
+                        {/* تم إخفاء رابط الورشة المجانية للجوال: <li><Link to="/free-course" onClick={() => setIsMobileMenuOpen(false)}>ورشة مجانية</Link></li> */}
                         <li>
                             {isHome ? (
                                 <a href="#testimonials" onClick={(e) => scrollToSection(e, 'testimonials')}>آراء الناس</a>
