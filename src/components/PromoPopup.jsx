@@ -4,7 +4,7 @@ import { X, Sparkles, ArrowLeft } from 'lucide-react';
 
 const PromoPopup = () => {
     // تشغيل / إيقاف العرض: غير القيمة إلى true لتفعيل العرض على الموقع
-    const isPromoEnabled = true;
+    const isPromoEnabled = false;
     const location = useLocation();
 
     // إخفاء الـ Popup في صفحة الكورس الخاص
