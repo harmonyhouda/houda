@@ -1,38 +1,40 @@
 import { useState, useEffect } from 'react';
-import { useLocation } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { X, Sparkles, ArrowLeft } from 'lucide-react';
 
 const PromoPopup = () => {
     // تشغيل / إيقاف العرض: غير القيمة إلى true لتفعيل العرض على الموقع
-    const isPromoEnabled = false;
+    const isPromoEnabled = true;
     const location = useLocation();
 
     // إخفاء الـ Popup في صفحة الكورس الخاص
     const isVipSession = location.pathname.startsWith('/vip-session/');
 
-    if (!isPromoEnabled || isVipSession) return null;
-
     const [isVisible, setIsVisible] = useState(false);
     const [showFloatingBadge, setShowFloatingBadge] = useState(false);
 
     const program = {
-        image: '/رحلة وعي وخلق الواقع.png',
-        alt: 'رحلة وعي وخلق الواقع — 4 أشهر',
-        badge: '✨ برنامج متكامل • 4 أشهر بمتابعة قريبة',
-        title: 'جاهزة تـخـرجـي مـن نـفـس السيناريو… وتـخـلـقـي واقعًا يـشـبـهـك؟',
-        desc: '4 أشهر من الوعي والتحرر والاستحقاق والظهور والمال… وصولًا لهوية جديدة وواقع تختارينه بوعي داخل مجموعة خاصة ومحدودة.',
-        link: 'https://wa.me/212643354739?text=' + encodeURIComponent('مرحباً، أريد الاستفسار عن برنامج رحلة وعي وخلق الواقع 🌸'),
-        btnText: 'أريد معرفة تفاصيل البرنامج'
+        image: '/فك التعلق.png',
+        alt: 'ورشة فك التعلّق | التحرر من ألم التعلّق',
+        badge: '✨ ورشة مكثفة • 21 و22 يناير 2027',
+        title: 'فك التعلّق | التحرر من ألم التعلّق',
+        desc: 'هل تعبتِ من التعلّق بشخص، ومن الخوف من فقدانه، ومن العودة إلى نفس الألم رغم محاولاتكِ للتجاوز؟لقاءان عميقان مع الكوتش هدى لفهم جذور التعلّق، والعمل على جروح الطفولة واستعادة الأمان الداخلي. لأنكِ تستحقين أن تحبّي دون أن تفقدي نفسكِ. 🤍',
+        link: '/program-details/فك-التعلق',
+        btnText: 'اكتشفي تفاصيل الورشة'
     };
 
     useEffect(() => {
+        if (!isPromoEnabled || isVipSession) return;
+
         // Show the popup after a 2-second delay
         const timer = setTimeout(() => {
             setIsVisible(true);
         }, 2000);
 
         return () => clearTimeout(timer);
-    }, []);
+    }, [isPromoEnabled, isVipSession]);
+
+    if (!isPromoEnabled || isVipSession) return null;
 
     const handleClose = () => {
         setIsVisible(false);
@@ -71,7 +73,7 @@ const PromoPopup = () => {
                             <div className="promo-content-sec">
                                 <span className="promo-badge">{program.badge}</span>
                                 <h3 className="promo-title">{program.title}</h3>
-                                <p className="promo-desc">
+                                <p className="promo-desc" style={{ whiteSpace: 'pre-line' }}>
                                     {program.desc}
                                 </p>
 
@@ -79,16 +81,14 @@ const PromoPopup = () => {
                                     <button className="promo-secondary-btn" onClick={handleClose}>
                                         تصفح الموقع أولاً
                                     </button>
-                                    <a 
-                                        href={program.link} 
-                                        target="_blank"
-                                        rel="noopener noreferrer"
+                                    <Link 
+                                        to={program.link} 
                                         className="promo-cta-btn"
                                         onClick={handleClose}
                                     >
                                         <span>{program.btnText}</span>
                                         <ArrowLeft size={18} />
-                                    </a>
+                                    </Link>
                                 </div>
                             </div>
                         </div>
@@ -101,10 +101,10 @@ const PromoPopup = () => {
                 <button 
                     className="promo-floating-badge" 
                     onClick={handleOpen}
-                    aria-label="عرض برامج هدى الدقاق"
+                    aria-label="عرض ورشة فك التعلّق"
                 >
                     <Sparkles size={20} className="promo-badge-icon" />
-                    <span className="promo-badge-text">رحلة وعي وخلق الواقع ✨</span>
+                    <span className="promo-badge-text">ورشة فك التعلّق ✨</span>
                 </button>
             )}
         </>
